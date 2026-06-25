@@ -33,3 +33,9 @@ Run the `POPTests` scheme from Xcode.
 - The repo is intentionally framework-shaped so tests can focus on design behavior.
 - The useful discussion is when protocols remove inheritance pressure and when they add unnecessary indirection.
 - Prefer small protocols with concrete call sites over broad "manager" abstractions.
+
+## Author
+
+Dambert Muñoz
+
+Email: [dmsantillana2705@gmail.com](mailto:dmsantillana2705@gmail.com)
